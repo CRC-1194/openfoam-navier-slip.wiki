@@ -13,3 +13,7 @@ Right now we are using [partialSlip](https://www.openfoam.com/documentation/guid
 **TODOS**
 
 * Tomislav: send papers to Mathis and Houssem (FST + Alternative analytic solution)
+
+## Mesh generation 
+
+- Clone a repository on the workstation and generate the study and the meshes there, then rsync the git repository into a duplicate openfoam-navier-slip-meshes and use symbolic links for the mesh. 
