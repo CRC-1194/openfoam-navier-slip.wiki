@@ -1,3 +1,12 @@
+[OpenFOAM Online Source Code Documentation](https://www.openfoam.com/documentation/guides/latest/doc/)
+
+# Meeting 2022 10 18 
+
+- Houssem: Get the Ph.D. thesis from Tobias Corneli (TUPrints) 
+- Does the arc have influence on the accuracy of the wedge discretization in OpenFOAM? Houssem: gather info on the wedge in OpenFOAM (User Guide, or other stuff), link everything here. 
+- Investigate the refinement ratio in blockMesh - what was done by Xiaoyu, what can we do in blockMesh?
+- Can we use anti-symmetry for the rotating plate to halve the number of cells. 
+
 # Meeting 2022 10 14
 
 Houssem: recover the project status
