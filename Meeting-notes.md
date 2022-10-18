@@ -2,6 +2,7 @@
 
 # Meeting 2022 10 18 
 
+- *Tomislav*: partial slip / Navier Slip on a rotating wall with a prescribed rotational velocity. 
 - Houssem: Get the Ph.D. thesis from Tobias Corneli (TUPrints) 
 - Does the arc have influence on the accuracy of the wedge discretization in OpenFOAM? Houssem: gather info on the wedge in OpenFOAM (User Guide, or other stuff), link everything here. 
 - Investigate the refinement ratio in blockMesh - what was done by Xiaoyu, what can we do in blockMesh?
