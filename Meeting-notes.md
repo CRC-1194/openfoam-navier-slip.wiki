@@ -6,6 +6,8 @@
 - Does the arc have influence on the accuracy of the wedge discretization in OpenFOAM? Houssem: gather info on the wedge in OpenFOAM (User Guide, or other stuff), link everything here. 
 - Investigate the refinement ratio in blockMesh - what was done by Xiaoyu, what can we do in blockMesh?
 - Can we use anti-symmetry for the rotating plate to halve the number of cells. 
+- Understand and document partialSlip in OpenFOAM and compare to Navier Slip from Dirk Gründing (PhD on TUPrints).
+- Engauge digitizer for scanning results from publications.
 
 # Meeting 2022 10 14
 
