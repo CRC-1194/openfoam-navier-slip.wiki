@@ -2,6 +2,7 @@
 
 # Meeting 2022 10 18 
 
+- [gmsh as alternative for the axissymmetric mesh generation](https://youtu.be/TN7CDvfZsH8)
 - Tomislav, Houssem: partial slip / Navier Slip on a rotating wall with a prescribed rotational velocity. Read about the Navier Slip in Dirk's thesis and figure out how to use Navier Slip with rotational velocity. 
 - Houssem: Get the Ph.D. thesis from Tobias Corneli (TUPrints) 
 - Does the arc have influence on the accuracy of the wedge discretization in OpenFOAM? Houssem: gather info on the wedge in OpenFOAM (User Guide, or other stuff), link everything here. 
