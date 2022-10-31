@@ -6,7 +6,7 @@
 
 - Houssem: [Navier-Slip alternative in OpenFOAM](https://www.degruyter.com/document/doi/10.1515/polyeng-2018-0343/html), partialSlip, Dirk's NavierSlip, **what is the difference**? Please document + insert this into Overleaf, we can discuss.   
 
-- Houssem&Mathis: ODE derivation for rotating rheometer that shows the impact of $`\nabla \mathbf{v}`$ in the Navier-Slip BC. 
+- Houssem&Mathis: ODE derivation for rotating rheometer that shows the impact of $\nabla \mathbf{v}$ in the Navier-Slip BC. 
 
 
 # Meeting 2022 10 18 
