@@ -1,5 +1,14 @@
 [OpenFOAM Online Source Code Documentation](https://www.openfoam.com/documentation/guides/latest/doc/)
 
+# Meeting 2022 10 31 
+
+- Houssem: update your fork repository using `main` branch in the central repo, pull from your fork to get the new foamSetRotationalVelocity applicatoin, use the application to set rotational velocity for the BC field values. Check applications/foamSetRotationalVelocity/foamSetRotationalVelocity.C for documentation on how to use it.
+
+- Houssem: [Navier-Slip alternative in OpenFOAM](https://www.degruyter.com/document/doi/10.1515/polyeng-2018-0343/html), partialSlip, Dirk's NavierSlip, **what is the difference**? Please document + insert this into Overleaf, we can discuss.   
+
+- Houssem&Mathis: ODE derivation for rotating rheometer that shows the impact of $`\nabla \mathbf{v}`$ in the Navier-Slip BC. 
+
+
 # Meeting 2022 10 18 
 
 - [gmsh as alternative for the axissymmetric mesh generation](https://youtu.be/TN7CDvfZsH8)
