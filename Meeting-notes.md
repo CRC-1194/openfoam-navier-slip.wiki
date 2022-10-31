@@ -12,7 +12,7 @@
 
 - Investigate the refinement ratio in blockMesh - what was done by Xiaoyu, what can we do in blockMesh?
 
-   mesh refinement with  simpleGrading or edgeGrading https://www.openfoam.com/documentation/user-guide/4-mesh-generation-and-  conversion/4.3-mesh-generation-with-the-blockmesh-utility
+   mesh refinement with  simpleGrading or edgeGrading https://www.openfoam.com/documentation/user-guide/4-mesh-generation-and-conversion/4.3-mesh-generation-with-the-blockmesh-utility
   
 - Can we use anti-symmetry for the rotating plate to halve the number of cells. 
 
