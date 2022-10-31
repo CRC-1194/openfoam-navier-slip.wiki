@@ -2,12 +2,27 @@
 
 # Meeting 2022 10 31 
 
-- Houssem: update your fork repository using `main` branch in the central repo, pull from your fork to get the new foamSetRotationalVelocity applicatoin, use the application to set rotational velocity for the BC field values. Check applications/foamSetRotationalVelocity/foamSetRotationalVelocity.C for documentation on how to use it.
+## Analytic solution
 
-- Houssem: [Navier-Slip alternative in OpenFOAM](https://www.degruyter.com/document/doi/10.1515/polyeng-2018-0343/html), partialSlip, Dirk's NavierSlip, **what is the difference**? Please document + insert this into Overleaf, we can discuss.   
+- Houssem: [Navier-Slip alternative in OpenFOAM](https://www.degruyter.com/document/doi/10.1515/polyeng-2018-0343/html), partialSlip, Dirk's NavierSlip, **what is the difference**? Please document + insert this into Overleaf, we can discuss.  
+ 
+- Houssem&Mathis: ODE derivation for rotating rheometer that shows the impact of $\nabla \mathbf{v}$ in the Navier-Slip BC.
 
-- Houssem&Mathis: ODE derivation for rotating rheometer that shows the impact of $\nabla \mathbf{v}$ in the Navier-Slip BC. 
+- Houssem: eigenvalues in the analytical model 
 
+## NavierSlip with Rotating Velocity
+
+- Houssem: update your fork repository, pull from your fork's main to get the new foamSetRotationalVelocity applicatoin, use the application to set rotational velocity for the BC field values. Check applications/foamSetRotationalVelocity/foamSetRotationalVelocity.C for documentation on how to use it. Use Slack if questions arise. 
+
+## Postprocessing - are we using enough cells in Z-axis direction?
+
+- Houssem: set up sample line in the z-direction and inform Tomislav for the Jupyter Notebook plot with markers. 
+
+## Parameter Studies
+
+- Houssem: vary slip length to see the influence on the torque. 
+
+- Houssem: [PyFoam](https://github.com/CRC-1194/zinf)
 
 # Meeting 2022 10 18 
 
