@@ -6,8 +6,18 @@
 - Tomislav, Houssem: partial slip / Navier Slip on a rotating wall with a prescribed rotational velocity. Read about the Navier Slip in Dirk's thesis and figure out how to use Navier Slip with rotational velocity. 
 - Houssem: Get the Ph.D. thesis from Tobias Corneli (TUPrints) 
 - Does the arc have influence on the accuracy of the wedge discretization in OpenFOAM? Houssem: gather info on the wedge in OpenFOAM (User Guide, or other stuff), link everything here. 
+
+    Arc has almost no influence on the simulation, since we compute only 2°
+    more infos on wedge https://www.openfoam.com/documentation/user-guide/4-mesh-generation-and-conversion/4.2-boundaries
+
 - Investigate the refinement ratio in blockMesh - what was done by Xiaoyu, what can we do in blockMesh?
+
+   mesh refinement with  simpleGrading or edgeGrading https://www.openfoam.com/documentation/user-guide/4-mesh-generation-and-  conversion/4.3-mesh-generation-with-the-blockmesh-utility
+  
 - Can we use anti-symmetry for the rotating plate to halve the number of cells. 
+
+   yes, but only if v_top=-v_buttom
+
 - Understand and document partialSlip in OpenFOAM and compare to Navier Slip from Dirk Gründing (PhD on TUPrints).
 - Engauge digitizer for scanning results from publications.
 
